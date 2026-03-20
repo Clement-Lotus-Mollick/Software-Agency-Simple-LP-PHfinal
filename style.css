@@ -1,0 +1,26 @@
+body{
+    margin: 0px;
+    padding: 0px;
+     font-family: "Raleway", sans-serif;
+     background-color: #F5F8FF;
+}
+.fixed_container{
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#nav_and_hero{
+    background-image: url(./assets/Mask\ group.png);
+    background-repeat: no-repeat;
+    background-position-x: center;
+}
+
+#checkOurwork{
+    margin-top: 90px;
+    text-align: center;
+}
+
+#footerTotal{
+    margin-top: 85px;
+    margin-bottom: 35px;
+}

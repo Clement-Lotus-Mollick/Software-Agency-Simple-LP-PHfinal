@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- google font  -->
+     <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<!-- google font end -->
+ <link rel="stylesheet" href="style.css">
+ <!-- tailwind add  -->
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <!-- tailwind add end  -->
+   <link rel="shortcut icon" href="./assets/Mask group.png" type="image/x-icon">
+  </head>
+    <title>Software Agency</title>
+</head>
+<body>
+    <section id="nav_and_hero" class="fixed_container h-[97vh]">
+        <div id="only_nav" class="flex flex-col md:flex-row justify-between items-center my-3">
+            <h1 class="font-bold text-3xl">YourUI</h1>
+
+            <div id="Navlists" class="flex items-center gap-3 md:gap-10 bg-white px-6 py-3 rounded-2xl">
+                <ul class="hover:text-blue-700 hover:font-bold">Home</ul>
+                <ul>About</ul>
+                <ul>Blog</ul>
+                <ul>Services</ul>
+            </div>
+
+            <div class="flex items-center gap-3">
+                <button>Sign In</button>
+                <button class="bg-blue-600 px-3 py-2 rounded-md text-white font-semibold">Sign Up</button>
+            </div>
+        </div>
+
+        <div id="only_hero" class="text-center flex flex-col items-center justify-center h-[74vh] md:h-[90vh]">
+            <h1 class="font-bold text-[52px] md:text-[73px] leading-[100%]">Awesome UI Dark<br>Template for<br>Software Agency</h1>
+            <button id="contactBtn" class="my-9 bg-[#252432] rounded-md px-8 py-4 text-white font-semibold">Get Started</button>
+        </div>
+    </section>
+
+    <section id="whatWeDo" class="fixed_container">
+        <h1 class="text-[60px] font-bold">What We Do</h1>
+        <div id="totalCards" class="grid grid-cols-1 px-2 md:px-0 md:grid-cols-3 gap-5">
+        <div class="bg-white drop-shadow-md px-2 py-3 rounded-md space-y-3">
+            <h1 class="text-[24px] font-semibold">Web Design</h1>
+            <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+        </div>
+        <div class="bg-white drop-shadow-md px-2 py-3 rounded-md space-y-3">
+            <h1 class="text-[24px] font-semibold">UI/UX Design</h1>
+            <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+        </div>
+        <div class="bg-white drop-shadow-md px-2 py-3 rounded-md space-y-3">
+            <h1 class="text-[24px] font-semibold">Responsive Design</h1>
+            <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+        </div>
+        <div class="bg-white drop-shadow-md px-2 py-3 rounded-md space-y-3">
+            <h1 class="text-[24px] font-semibold">E-commerce Solutions</h1>
+            <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+        </div>
+        <div class="bg-white drop-shadow-md px-2 py-3 rounded-md space-y-3">
+            <h1 class="text-[24px] font-semibold">Webflow</h1>
+            <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+        </div>
+        <div class="bg-white drop-shadow-md px-2 py-3 rounded-md space-y-3">
+            <h1 class="text-[24px] font-semibold">Custom Development</h1>
+            <p>From concept to launch, we create stunning, user-centric websites that elevate your brand and engage your audience.</p>
+        </div>
+        </div>
+    </section>
+
+    <section id="checkOurwork" class="fixed_container">
+        <h1 class="text-[32px] md:text-[60px] font-bold">Check Our Projects</h1>
+        <p class="text-center mb-4 text-gray-500">Take a look at some of our recent projects to see how we've helped<br>businesses like yours succeed online.</p>
+        <div id="projectImages" class="grid grid-cols-1 px-2 md:px-0 md:grid-cols-3 justify-center items-center gap-3">
+            <div class="drop-shadow-md"><img src="./assets/Screenshot_1.png" alt=""></div>
+            <div class="drop-shadow-md"><img src="./assets/Screenshot_2.png" alt=""></div>
+            <div class="drop-shadow-md"><img src="./assets/Screenshot_3.png" alt=""></div>
+            <div class="drop-shadow-md"><img src="./assets/Screenshot_4.png" alt=""></div>
+            <div class="drop-shadow-md"><img src="./assets/Screenshot_5.png" alt=""></div>
+            <div class="drop-shadow-md"><img src="./assets/Screenshot_6.png" alt=""></div>
+        </div>
+    </section>
+
+    <section id="Reviews" class="mt-8">
+       <div class="flex flex-col md:flex-row justify-center items-center gap-3 text-center">
+        <div class="text-center"><img src="./assets/Group 13679.png" alt=""></div>
+        <div>
+        <p>5.0 Based on 145 Reviews</p>
+        <div><img src="./assets/Group 13681.png" alt=""></div>
+        </div>
+       </div> 
+    </section>
+
+    <section id="getINtouch" class="fixed_container">
+        <h1 class="text-[32px] md:text-[60px] font-bold text-center mt-16">Get In Touch</h1>
+<div id="TotalForm" class="flex justify-center px-4">
+  <form class="w-full max-w-md space-y-4">
+    
+    <!-- Email -->
+    <div>
+      <label for="email" class="block font-semibold mb-1">Email</label>
+      <input 
+        type="email" 
+        id="email"
+        placeholder="youremail@gmail.com"
+        class="w-full h-12 px-4 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      >
+    </div>
+
+    <!-- Name -->
+    <div>
+      <label for="name" class="block font-semibold mb-1">Name</label>
+      <input 
+        type="text" 
+        id="name"
+        placeholder="Md Hridoy"
+        class="w-full h-12 px-4 rounded-md border border-gray-300 focus:outline-none focus:ring-2 focus:ring-blue-500"
+      >
+    </div>
+
+    <!-- Message -->
+    <div>
+      <label for="message" class="block font-semibold mb-1">Message</label>
+      <textarea 
+        id="message"
+        rows="5"
+        placeholder="Hello there, I hope you are fine..."
+        class="w-full p-4 rounded-md border border-gray-300 resize-none focus:outline-none focus:ring-2 focus:ring-blue-500"
+      ></textarea>
+    </div>
+
+    <!-- Button -->
+    <button 
+      type="submit"
+      class="w-full bg-blue-500 text-white py-3 rounded-md hover:bg-gray-800 transition"
+    >
+      Send Message
+    </button>
+
+  </form>
+</div>
+    </section>
+
+    <section id="footerTotal" class="fixed_container bg-white rounded-3xl h-[300px] px-1">
+        <div class="flex flex-col md:flex-row justify-between items-center p-1 md:p-8  h-[300px]">
+            <div class="flex flex-col gap-7">
+                <h1 class="font-bold text-3xl">YourUI</h1>
+                <p>Ready to elevate your online presence?<br>Contact us today to discuss your project and<br>discover how we can bring your vision to life.</p>
+            </div>
+            <div>
+                <ul class="flex items-center gap-4">
+                    <li>Home</li>
+                    <li>About</li>
+                    <li>Blog</li>
+                    <li>Services</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- adding js  -->
+     <script src="script.js"></script>
+     <!-- adding js end -->
+</body>
+</html>
